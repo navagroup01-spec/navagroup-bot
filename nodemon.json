@@ -1,0 +1,4 @@
+{
+  "ignore": ["data", ".data", "tmp", ".tmp", "session", ".session", "sessions", ".sessions", "logs", ".logs", "*.log"],
+  "ext": "js,json"
+}
